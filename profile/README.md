@@ -5,8 +5,8 @@
 <h1 align="center">Wudi Studio</h1>
 
 <p align="center">
-  替日常工作，做順手的軟體<br>
-  Handy software for everyday work
+  工欲善其事<br>
+  Good work starts with…
 </p>
 
 <p align="center">
@@ -26,7 +26,7 @@ Wudi Studio makes desktop tools for the small jobs that eat your day: redacting 
 |---|---|---|
 | <img src="https://wudistudio.com/assets/home-icon-capture.png" width="28" height="28" alt=""><br>**[WudiCapture 迅截](https://wudistudio.com/WudiCapture/)** | 截圖、標註，一鍵遮蔽身分證號、統一編號與人臉，再放心分享；所有處理都在本機完成。<br>Capture, annotate, and redact ID numbers, tax IDs and faces in one click; everything stays on your computer. | Windows · Linux |
 | <img src="https://wudistudio.com/assets/home-icon-mapbuilder.png" width="28" height="28" alt=""><br>**[WudiMapBuilder](https://wudistudio.com/WudiMapBuilder/)** | SQL Server 與 PostgreSQL 的資料庫工作台：即時篩選物件、搜尋程式碼內文、維護欄位說明，並匯出資料字典（HTML、Excel、Word）。<br>A workbench for SQL Server and PostgreSQL: filter objects, search inside code, keep column descriptions, and export data dictionaries to HTML, Excel or Word. | Windows |
-| <img src="https://wudistudio.com/WudiAgent/assets/icon-192.png" width="28" height="28" alt=""><br>**[WudiAgent](https://wudistudio.com/WudiAgent/)** | 用中文跟 Claude 對話，讓它讀程式、改程式、執行指令；開啟 AI 辦公室，由主管把工作分派給員工小組。<br>Talk to Claude to read code, edit files and run commands, or open the AI office where a manager hands work to a team. | Windows · 需要 Anthropic API 金鑰或 Claude 訂閱 · Requires an Anthropic API key or Claude subscription |
+| <img src="https://wudistudio.com/WudiAgent/assets/icon-192.png" width="28" height="28" alt=""><br>**[WudiAgent](https://wudistudio.com/WudiAgent/)** | 用中文跟 Claude 對話，讓它讀程式、改程式、執行指令；開啟 AI 辦公室，由主管把工作分派給員工小組。<br>Talk to Claude to read code, edit files and run commands, or open the AI office where a manager hands work to a team. | Windows · 需要 Anthropic API 金鑰 · Requires an Anthropic API key |
 
 ## 我們的做法 · How we build software
 
